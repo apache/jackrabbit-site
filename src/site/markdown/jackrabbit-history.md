@@ -26,6 +26,7 @@ For recent events, have a look at the [News Archive](news-archive.html).
 
 Jackrabbit in 2026
 ------------------
+* September 2026: [Jackrabbit Status September 2026](status/board-report-2026-09.html)
 * June 2026: [Jackrabbit Status June 2026](status/board-report-2026-06.html)
 * March 2026: [Jackrabbit Status March 2026](status/board-report-2026-03.html)
 
