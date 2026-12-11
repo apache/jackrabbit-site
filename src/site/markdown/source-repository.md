@@ -23,6 +23,6 @@ and the [Apache instructions](https://www.apache.org/dev/version-control.html)
 for using Git.
 
 The Jackrabbit source code is mostly available at both
-<https://github.com/apache/jackrabbit-filevault> and at <https://gitbox.apache.org/repos/asf/jackrabbit.git>.
+<https://github.com/apache/jackrabbit> and at <https://gitbox.apache.org/repos/asf/jackrabbit.git>.
 
 Some parts (site, sandbox and commons modules) are still located in Subversion at <https://svn.apache.org/repos/asf/jackrabbit/>.
