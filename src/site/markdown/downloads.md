@@ -38,7 +38,7 @@ on your preferred mirror.
 * Latest stable FileVault releases:
     * [Apache Jackrabbit FileVault 4.x](#vlt) (Java 11 and later)
     * [Apache Jackrabbit FileVault 3.8.4](#vlt8) (Java 8 and later)
-    * [Apache Jackrabbit FileVault 3.2.8](#vltjava7) (Java 7 and later)
+    * [Apache Jackrabbit FileVault 3.2.10](#vltjava8) (Java 8 to Java 13)
 * Latest stable FileVault Plugin release: [Apache Jackrabbit FileVault Package Maven Plugin 1.4.0](#vltplg)
 * [Release Archive](#archive)
 
@@ -189,16 +189,15 @@ Also see the Jackrabbit FileVault [documentation](/filevault/index.html) for mor
 
 
 
-<a class='anchor' name='vltjava7'></a>
-Apache Jackrabbit FileVault 3.2.8 (March 21st, 2019)
+<a class='anchor' name='vltjava8'></a>
+Apache Jackrabbit FileVault 3.2.10 (2026-12-14)
 --------------------------------------------------
-Jackrabbit FileVault 3.2.8 is the latest stable release of repository content synchronization tool still compatible with Java 7. If possible use FileVault 3.4.0 or newer which requires Java 8.
+Jackrabbit FileVault 3.2.10 is the latest *maintenance release* of repository content synchronization tool compatible with Java 8. If possible use FileVault 4 which requires Java 11.
 
-See the [full release notes](https://downloads.apache.org/jackrabbit/filevault/3.2.8/RELEASE-NOTES.txt) for more details.
+See the [full release notes](https://downloads.apache.org/jackrabbit/filevault/3.2.10/RELEASE-NOTES.txt) for more details.
 
-* [jackrabbit-filevault-3.2.8-src.zip](https://www.apache.org/dyn/closer.lua/jackrabbit/filevault/3.2.8/jackrabbit-filevault-3.2.8-src.zip)
-    (1.5M, source zip, [pgp](https://downloads.apache.org/jackrabbit/filevault/3.2.8/jackrabbit-filevault-3.2.8-src.zip.asc), [sha512](https://downloads.apache.org/jackrabbit/filevault/3.2.8/jackrabbit-filevault-3.2.8-src.zip.sha512))
-* Binaries (and also sources) are provided via [Maven Central](https://central.sonatype.org/) with [group id `org.apache.jackrabbit.vault`](https://repo1.maven.org/maven2/org/apache/jackrabbit/vault/)
+* [jackrabbit-filevault-3.2.10-source-release.zip](https://www.apache.org/dyn/closer.lua/jackrabbit/filevault/3.2.10/jackrabbit-filevault-3.2.10-source-release.zip)
+    (3M, source zip, [pgp](https://downloads.apache.org/jackrabbit/filevault/3.2.10/jackrabbit-filevault-3.2.10-source-release.zip.asc), [sha512](https://downloads.apache.org/jackrabbit/filevault/3.2.10/jackrabbit-filevault-3.2.10-source-release.zip.sha512))
 
 Also see the Jackrabbit FileVault [documentation](/filevault/index.html) for more information about this project.
 
