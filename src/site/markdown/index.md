@@ -38,9 +38,9 @@ Apache Jackrabbit is a project of the [Apache Software Foundation](http://www.ap
 
 #### 2026-12-14: Apache Jackrabbit Filevault 3.2.10 released
 Apache Jackrabbit FileVault 3.2.10 is a *maintenance release*
-of the repository content synchronization tool. It requires Java 8
+of the repository content synchronization tool. It supports Java 7
 and is compatible with Java versions up to 13.
-See the [downloads](downloads.html#javavlt8) page for more details.
+See the [downloads](downloads.html#javavlt7) page for more details.
 
 #### 2026-12-11: Apache Jackrabbit FileVault 4.3.1 released
 Apache Jackrabbit FileVault 4.3.1 is the current stable release
